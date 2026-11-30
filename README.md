@@ -40,7 +40,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 </p>
 
 <p align="center">
-  <img src="./network.svg" alt="Animated neural network with signals flowing from input to output" width="100%" />
+  <img src="./neural-web.svg" alt="Animated neural network with signals flowing from input to output" width="100%" />
 </p>
 
 ### 📊 Activity
