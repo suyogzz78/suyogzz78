@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 72" width="960" height="72" role="img" aria-label="About">
+<style>
+.g{animation-duration:4.5s;animation-iteration-count:infinite;animation-delay:0s}
+.st{stroke-dasharray:676;stroke-dashoffset:676;animation-name:st;animation-timing-function:ease-out}
+@keyframes st{0%,8%{stroke-dashoffset:676;opacity:1}16%,72%{stroke-dashoffset:0;opacity:1}90%,100%{stroke-dashoffset:0;opacity:0}}
+.sp{opacity:0;transform-origin:216px 36px;animation-name:sp}
+@keyframes sp{0%,15%{opacity:0;transform:scale(.3)}18%{opacity:1;transform:scale(1.15)}22%,72%{opacity:1;transform:scale(1)}90%,100%{opacity:0}}
+.rc{animation-name:rc;animation-timing-function:ease-out}
+@keyframes rc{0%,7%{transform:translateX(0)}9%{transform:translateX(8px)}20%,100%{transform:translateX(0)}}
+.fl{opacity:0;transform-origin:852px 36px;animation-name:fl}
+@keyframes fl{0%,7%{opacity:0;transform:scale(.4)}9%{opacity:.9;transform:scale(1)}16%,100%{opacity:0;transform:scale(2)}}
+</style><defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8FA6CC" opacity=".12"/></pattern><radialGradient id="r" cx="1" cy=".5" r=".5"><stop offset="0" stop-color="#E5383B" stop-opacity=".18"/><stop offset="1" stop-color="#E5383B" stop-opacity="0"/></radialGradient></defs>
+<rect width="960" height="72" rx="14" fill="#040A1C"/><rect width="960" height="72" rx="14" fill="url(#d)"/><rect width="960" height="72" rx="14" fill="url(#r)"/><g fill="none" stroke="#E8EEFA" stroke-width="1" opacity=".16"><path d="M0 0L90 0M0 0L84 32M0 0L64 64M0 0L32 84M0 0L0 90"/><path d="M30 0Q26 8 28 11Q20 18 21 21Q12 22 11 28Q6 27 0 30"/><path d="M60 0Q52 16 55 22Q40 36 42 42Q24 44 22 55Q12 54 0 60"/><path d="M90 0Q78 24 83 33Q60 54 64 64Q36 66 33 83Q18 80 0 90"/></g>
+<text x="40" y="45" font-family="ui-monospace,Consolas,monospace" font-size="14" letter-spacing="3" fill="#E5383B">01 /</text>
+<text x="96" y="46" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#E8EEFA">About</text>
+<path class="g st" d="M852 36 Q534 41 216 36" fill="none" stroke="#E8EEFA" stroke-width="1.6" stroke-linecap="round"/>
+<g class="g sp"><path d="M216 36L202 28M216 36L201 42M216 36L213 21M216 36L214 51M216 36L226 25M216 36L227 46" stroke="#E8EEFA" stroke-width="1" fill="none"/><circle cx="216" cy="36" r="3.2" fill="#E5383B"/></g>
+<circle class="g fl" cx="852" cy="36" r="9" fill="#E8EEFA"/>
+<g class="g rc">
+  <path d="M852 30 L872 25 V47 L852 42 Z" fill="#13306B" stroke="#8FA6CC" stroke-opacity=".6"/>
+  <rect x="870" y="20" width="66" height="32" rx="10" fill="#13306B" stroke="#8FA6CC" stroke-opacity=".6"/>
+  <rect x="870" y="40" width="66" height="5" fill="#E5383B"/>
+  <rect x="886" y="14" width="34" height="9" rx="4.5" fill="#0B1D47" stroke="#E5383B" stroke-opacity=".8"/>
+  <circle cx="850" cy="36" r="4" fill="#040A1C" stroke="#E5383B" stroke-width="1.6"/>
+</g>
+</svg>
