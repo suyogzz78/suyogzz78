@@ -34,7 +34,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 <img src="./assets/s-building.svg" alt="What I'm building" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&width=640&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Deep+learning+%C2%B7+GenAI+%C2%B7+LLMs" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=600&size=26&duration=2800&pause=900&color=E8EEFA&background=040A1C&center=true&vCenter=true&width=960&height=64&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Deep+learning+%C2%B7+GenAI+%C2%B7+LLMs" width="100%" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
 </p>
 
 <p align="center">
