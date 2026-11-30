@@ -32,7 +32,7 @@
 
   <text x="70" y="110" class="m" font-size="15" letter-spacing="4" fill="#8FA6CC"><tspan fill="#E5383B" class="dot">●</tspan>  AI ENGINEER · NEPAL</text>
   <text x="68" y="190" class="t" font-size="76" font-weight="800" fill="#E8EEFA" letter-spacing="-2">Suyog Gautam</text>
-  <text x="70" y="236" class="t" font-size="24" fill="#8FA6CC">RAG chatbots in production · supervised ML · full stack</text>
+  <text x="70" y="236" class="t" font-size="24" font-style="italic" fill="#8FA6CC">“Teaching machines to think, <tspan fill="#E8EEFA">one model at a time.</tspan>”</text>
   <rect x="70" y="262" width="64" height="4" rx="2" fill="#E5383B"/>
 
   <!-- shooter nozzle + strand -->
