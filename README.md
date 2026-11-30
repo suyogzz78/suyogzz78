@@ -12,9 +12,9 @@
 
 ### 🕸️ About
 
-I'm an **AI engineer** who builds things that stay up. As a solo developer I design, ship and run **RAG-based chatbots that are live in production**, from document ingestion and retrieval to the web app users talk to.
+I'm an **AI engineer** who builds things that stay up. As a solo developer I design, ship and run **RAG-based chatbots that real users rely on**, from document ingestion and retrieval to the web app users talk to.
 
-- 🔭 **Now:** production RAG chatbots with LangChain
+- 🔭 **Now:** RAG chatbots with LangChain
 - 🧠 **Learning:** supervised ML, classification and regression
 - 🎓 **Studying:** B.Sc. CSIT, Vedas College
 - ⚡ **Before AI:** full-stack MERN apps and competitive programming
@@ -37,7 +37,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🤖 **Production RAG chatbots** | Retrieval-augmented assistants live in production, built and run solo | Python · LangChain · React |
+| 🤖 **RAG chatbots** | Retrieval-augmented assistants used by real users, built and run solo | Python · LangChain · React |
 | 🎥 [**Examora**](https://github.com/suyogzz78/Examora-final) | Proctored exam platform with KNN face verification, gaze and head-pose tracking | MERN · Computer vision |
 | 🛒 [**MERN Store**](https://github.com/suyogzz78/EcommercesiteusingMERN) | E-commerce with JWT auth, cart and orders | React · Node · MongoDB |
 | 📌 [**Pinterest Clone**](https://github.com/suyogzz78/pinterest_clone) | Masonry image browsing, [live demo](https://pinterest-clone-iota-seven.vercel.app) | React |
