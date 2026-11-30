@@ -33,14 +33,15 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 **Languages & tools**<br/>
 <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,git,github,postman,vscode,vercel&theme=dark" alt="C, C++, Java, C#, Git, GitHub, Postman, VS Code, Vercel" />
 
-### 📌 Selected work
+### 🧠 What I'm building
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🤖 **RAG chatbots** | Retrieval-augmented assistants used by real users, built and run solo | Python · LangChain · React |
-| 🎥 [**Examora**](https://github.com/suyogzz78/Examora-final) | Proctored exam platform with KNN face verification, gaze and head-pose tracking | MERN · Computer vision |
-| 🛒 [**MERN Store**](https://github.com/suyogzz78/EcommercesiteusingMERN) | E-commerce with JWT auth, cart and orders | React · Node · MongoDB |
-| 📌 [**Pinterest Clone**](https://github.com/suyogzz78/pinterest_clone) | Masonry image browsing, [live demo](https://pinterest-clone-iota-seven.vercel.app) | React |
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&width=640&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Classification+%C2%B7+Regression+%C2%B7+RAG" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
+</p>
+
+<p align="center">
+  <img src="./network.svg" alt="Animated neural network with signals flowing from input to output" width="100%" />
+</p>
 
 ### 📊 Activity
 

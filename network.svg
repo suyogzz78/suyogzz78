@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Animated neural network: signals flow from input to output">
+<style>.e{stroke:#8FA6CC;stroke-opacity:.18;stroke-width:1}.n{fill:#0B1D47;stroke:#E8EEFA;stroke-opacity:.6;stroke-width:1.5}.o{fill:#E5383B}.l{font:12px ui-monospace,Consolas,monospace;letter-spacing:3px;fill:#8FA6CC}
+.g{animation:g 2.4s ease-in-out infinite}@keyframes g{0%,100%{opacity:.35}50%{opacity:1}}</style>
+<rect width="960" height="300" rx="18" fill="#040A1C"/>
+<pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8FA6CC" opacity=".1"/></pattern>
+<rect width="960" height="300" rx="18" fill="url(#d)"/>
+<path class="e" fill="none" d="M130 92Q250 76 370 44"/>
+<path class="e" fill="none" d="M130 92Q250 100 370 92"/>
+<path class="e" fill="none" d="M130 92Q250 124 370 140"/>
+<path class="e" fill="none" d="M130 92Q250 148 370 188"/>
+<path class="e" fill="none" d="M130 92Q250 172 370 236"/>
+<path class="e" fill="none" d="M130 140Q250 100 370 44"/>
+<path class="e" fill="none" d="M130 140Q250 124 370 92"/>
+<path class="e" fill="none" d="M130 140Q250 148 370 140"/>
+<path class="e" fill="none" d="M130 140Q250 172 370 188"/>
+<path class="e" fill="none" d="M130 140Q250 196 370 236"/>
+<path class="e" fill="none" d="M130 188Q250 124 370 44"/>
+<path class="e" fill="none" d="M130 188Q250 148 370 92"/>
+<path class="e" fill="none" d="M130 188Q250 172 370 140"/>
+<path class="e" fill="none" d="M130 188Q250 196 370 188"/>
+<path class="e" fill="none" d="M130 188Q250 220 370 236"/>
+<path class="e" fill="none" d="M370 44Q490 52 610 44"/>
+<path class="e" fill="none" d="M370 44Q490 76 610 92"/>
+<path class="e" fill="none" d="M370 44Q490 100 610 140"/>
+<path class="e" fill="none" d="M370 44Q490 124 610 188"/>
+<path class="e" fill="none" d="M370 44Q490 148 610 236"/>
+<path class="e" fill="none" d="M370 92Q490 76 610 44"/>
+<path class="e" fill="none" d="M370 92Q490 100 610 92"/>
+<path class="e" fill="none" d="M370 92Q490 124 610 140"/>
+<path class="e" fill="none" d="M370 92Q490 148 610 188"/>
+<path class="e" fill="none" d="M370 92Q490 172 610 236"/>
+<path class="e" fill="none" d="M370 140Q490 100 610 44"/>
+<path class="e" fill="none" d="M370 140Q490 124 610 92"/>
+<path class="e" fill="none" d="M370 140Q490 148 610 140"/>
+<path class="e" fill="none" d="M370 140Q490 172 610 188"/>
+<path class="e" fill="none" d="M370 140Q490 196 610 236"/>
+<path class="e" fill="none" d="M370 188Q490 124 610 44"/>
+<path class="e" fill="none" d="M370 188Q490 148 610 92"/>
+<path class="e" fill="none" d="M370 188Q490 172 610 140"/>
+<path class="e" fill="none" d="M370 188Q490 196 610 188"/>
+<path class="e" fill="none" d="M370 188Q490 220 610 236"/>
+<path class="e" fill="none" d="M370 236Q490 148 610 44"/>
+<path class="e" fill="none" d="M370 236Q490 172 610 92"/>
+<path class="e" fill="none" d="M370 236Q490 196 610 140"/>
+<path class="e" fill="none" d="M370 236Q490 220 610 188"/>
+<path class="e" fill="none" d="M370 236Q490 244 610 236"/>
+<path class="e" fill="none" d="M610 44Q730 88 850 116"/>
+<path class="e" fill="none" d="M610 44Q730 112 850 164"/>
+<path class="e" fill="none" d="M610 92Q730 112 850 116"/>
+<path class="e" fill="none" d="M610 92Q730 136 850 164"/>
+<path class="e" fill="none" d="M610 140Q730 136 850 116"/>
+<path class="e" fill="none" d="M610 140Q730 160 850 164"/>
+<path class="e" fill="none" d="M610 188Q730 160 850 116"/>
+<path class="e" fill="none" d="M610 188Q730 184 850 164"/>
+<path class="e" fill="none" d="M610 236Q730 184 850 116"/>
+<path class="e" fill="none" d="M610 236Q730 208 850 164"/>
+<path d="M130 140Q250 124 370 92Q490 148 610 188Q730 160 850 116" fill="none" stroke="#E5383B" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-0.00s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E5383B"><animateMotion dur="3s" begin="-0.00s" repeatCount="indefinite" path="M130 140Q250 124 370 92Q490 148 610 188Q730 160 850 116"/></circle>
+<path d="M130 92Q250 172 370 236Q490 148 610 44Q730 112 850 164" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-0.35s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-0.35s" repeatCount="indefinite" path="M130 92Q250 172 370 236Q490 148 610 44Q730 112 850 164"/></circle>
+<path d="M130 188Q250 124 370 44Q490 148 610 236Q730 184 850 116" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-0.70s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-0.70s" repeatCount="indefinite" path="M130 188Q250 124 370 44Q490 148 610 236Q730 184 850 116"/></circle>
+<path d="M130 92Q250 76 370 44Q490 124 610 188Q730 184 850 164" fill="none" stroke="#E5383B" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-1.05s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E5383B"><animateMotion dur="3s" begin="-1.05s" repeatCount="indefinite" path="M130 92Q250 76 370 44Q490 124 610 188Q730 184 850 164"/></circle>
+<path d="M130 92Q250 100 370 92Q490 76 610 44Q730 112 850 164" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-1.40s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-1.40s" repeatCount="indefinite" path="M130 92Q250 100 370 92Q490 76 610 44Q730 112 850 164"/></circle>
+<path d="M130 92Q250 172 370 236Q490 148 610 44Q730 88 850 116" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-1.75s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-1.75s" repeatCount="indefinite" path="M130 92Q250 172 370 236Q490 148 610 44Q730 88 850 116"/></circle>
+<path d="M130 188Q250 220 370 236Q490 148 610 44Q730 112 850 164" fill="none" stroke="#E5383B" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-2.10s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E5383B"><animateMotion dur="3s" begin="-2.10s" repeatCount="indefinite" path="M130 188Q250 220 370 236Q490 148 610 44Q730 112 850 164"/></circle>
+<path d="M130 92Q250 100 370 92Q490 76 610 44Q730 88 850 116" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-2.45s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-2.45s" repeatCount="indefinite" path="M130 92Q250 100 370 92Q490 76 610 44Q730 88 850 116"/></circle>
+<path d="M130 140Q250 172 370 188Q490 148 610 92Q730 112 850 116" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="40 900"><animate attributeName="stroke-dashoffset" from="40" to="-900" dur="3s" begin="-2.80s" repeatCount="indefinite"/></path>
+<circle r="3.5" fill="#E8EEFA"><animateMotion dur="3s" begin="-2.80s" repeatCount="indefinite" path="M130 140Q250 172 370 188Q490 148 610 92Q730 112 850 116"/></circle>
+<circle class="n g" style="animation-delay:0.00s" cx="130" cy="92" r="9"/>
+<circle class="n g" style="animation-delay:0.15s" cx="130" cy="140" r="9"/>
+<circle class="n g" style="animation-delay:0.30s" cx="130" cy="188" r="9"/>
+<text class="l" x="130" y="276" text-anchor="middle">INPUT</text>
+<circle class="n g" style="animation-delay:0.30s" cx="370" cy="44" r="9"/>
+<circle class="n g" style="animation-delay:0.45s" cx="370" cy="92" r="9"/>
+<circle class="n g" style="animation-delay:0.60s" cx="370" cy="140" r="9"/>
+<circle class="n g" style="animation-delay:0.75s" cx="370" cy="188" r="9"/>
+<circle class="n g" style="animation-delay:0.90s" cx="370" cy="236" r="9"/>
+<text class="l" x="370" y="276" text-anchor="middle">HIDDEN</text>
+<circle class="n g" style="animation-delay:0.60s" cx="610" cy="44" r="9"/>
+<circle class="n g" style="animation-delay:0.75s" cx="610" cy="92" r="9"/>
+<circle class="n g" style="animation-delay:0.90s" cx="610" cy="140" r="9"/>
+<circle class="n g" style="animation-delay:1.05s" cx="610" cy="188" r="9"/>
+<circle class="n g" style="animation-delay:1.20s" cx="610" cy="236" r="9"/>
+<text class="l" x="610" y="276" text-anchor="middle">HIDDEN</text>
+<circle class="n o g" style="animation-delay:0.90s" cx="850" cy="116" r="11"/>
+<circle class="n o g" style="animation-delay:1.05s" cx="850" cy="164" r="11"/>
+<text class="l" x="850" y="276" text-anchor="middle">OUTPUT</text>
+</svg>
