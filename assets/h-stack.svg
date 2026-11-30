@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 72" width="960" height="72" role="img" aria-label="Stack">
+<style>.s{stroke-dasharray:560;stroke-dashoffset:560;animation:s 2.4s ease-out forwards}@keyframes s{to{stroke-dashoffset:0}}.k{animation:k 2s ease-in-out infinite}@keyframes k{50%{opacity:.35}}</style><defs><pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8FA6CC" opacity=".12"/></pattern><radialGradient id="r" cx="1" cy=".5" r=".5"><stop offset="0" stop-color="#E5383B" stop-opacity=".18"/><stop offset="1" stop-color="#E5383B" stop-opacity="0"/></radialGradient></defs><rect width="960" height="72" rx="14" fill="#040A1C"/><rect width="960" height="72" rx="14" fill="url(#d)"/><rect width="960" height="72" rx="14" fill="url(#r)"/><g fill="none" stroke="#E8EEFA" stroke-width="1" opacity=".16"><path d="M0 0L90 0M0 0L84 32M0 0L64 64M0 0L32 84M0 0L0 90"/><path d="M30 0Q26 8 28 11Q20 18 21 21Q12 22 11 28Q6 27 0 30"/><path d="M60 0Q52 16 55 22Q40 36 42 42Q24 44 22 55Q12 54 0 60"/><path d="M90 0Q78 24 83 33Q60 54 64 64Q36 66 33 83Q18 80 0 90"/></g>
+<text x="40" y="45" font-family="ui-monospace,Consolas,monospace" font-size="14" letter-spacing="3" fill="#E5383B">02 /</text>
+<text x="96" y="46" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#E8EEFA">Stack</text>
+<path class="s" d="M258 36 Q579 44 900 36" fill="none" stroke="#E8EEFA" stroke-opacity=".5" stroke-width="1.2"/>
+<circle class="k" cx="904" cy="36" r="4" fill="#E5383B"/>
+</svg>

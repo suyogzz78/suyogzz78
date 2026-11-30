@@ -8,9 +8,7 @@
   <a href="mailto:sutman219@gmail.com"><img src="https://img.shields.io/badge/Email-E5383B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
-
-### 🕸️ About
+<img src="./assets/h-about.svg" alt="About" width="100%" />
 
 I'm an **AI engineer** who builds things that stay up. As a solo developer I design, ship and run **RAG-based chatbots that real users rely on**, from document ingestion and retrieval to the web app users talk to.
 
@@ -19,7 +17,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 - 🎓 **Studying:** B.Sc. CSIT, Vedas College
 - ⚡ **Before AI:** full-stack MERN apps and competitive programming
 
-### 🧰 Stack
+<img src="./assets/h-stack.svg" alt="Stack" width="100%" />
 
 **AI / ML**<br/>
 <img src="https://skillicons.dev/icons?i=py,tensorflow,sklearn&theme=dark" alt="Python, TensorFlow, scikit-learn" />
@@ -33,7 +31,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 **Languages & tools**<br/>
 <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,git,github,postman,vscode,vercel&theme=dark" alt="C, C++, Java, C#, Git, GitHub, Postman, VS Code, Vercel" />
 
-### 🧠 What I'm building
+<img src="./assets/h-building.svg" alt="What I'm building" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&width=640&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Deep+learning+%C2%B7+GenAI+%C2%B7+LLMs" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
@@ -43,7 +41,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
   <img src="./neural-web.svg" alt="Animated neural network with signals flowing from input to output" width="100%" />
 </p>
 
-### 📊 Activity
+<img src="./assets/h-activity.svg" alt="Activity" width="100%" />
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=suyogzz78&show_icons=true&hide_border=true&bg_color=040A1C&title_color=E5383B&text_color=E8EEFA&icon_color=E5383B&ring_color=E5383B" alt="GitHub stats" height="165" />
@@ -52,3 +50,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=suyogzz78&hide_border=true&background=040A1C&ring=E5383B&fire=E5383B&currStreakLabel=E5383B&sideLabels=E8EEFA&currStreakNum=E8EEFA&sideNums=E8EEFA&dates=8FA6CC&stroke=13306B" alt="GitHub streak" />
 </p>
+
+<br/>
+
+<img src="./assets/footer.svg" alt="Thanks for swinging by" width="100%" />
