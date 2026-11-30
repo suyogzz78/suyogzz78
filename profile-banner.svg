@@ -9,6 +9,8 @@
     @keyframes shoot{0%{stroke-dashoffset:700}12%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
     @keyframes hit{0%,11%{opacity:0}13%,80%{opacity:1}100%{opacity:0}}
     @keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+    .q{opacity:0;animation:q 10.5s infinite}.q1{animation-delay:3.5s}.q2{animation-delay:7s}
+    @keyframes q{0%{opacity:0}4%,29%{opacity:1}33%,100%{opacity:0}}
   </style>
   <defs>
     <radialGradient id="glow" cx=".82" cy=".6" r=".5"><stop offset="0" stop-color="#1D4396" stop-opacity=".6"/><stop offset="1" stop-color="#040A1C" stop-opacity="0"/></radialGradient>
@@ -32,7 +34,9 @@
 
   <text x="70" y="110" class="m" font-size="15" letter-spacing="4" fill="#8FA6CC"><tspan fill="#E5383B" class="dot">●</tspan>  AI ENGINEER · NEPAL</text>
   <text x="68" y="190" class="t" font-size="76" font-weight="800" fill="#E8EEFA" letter-spacing="-2">Suyog Gautam</text>
-  <text x="70" y="236" class="t" font-size="24" font-style="italic" fill="#8FA6CC">“Teaching machines to think, <tspan fill="#E8EEFA">one model at a time.</tspan>”</text>
+  <text x="70" y="236" class="t q q0" font-size="24" font-style="italic" fill="#8FA6CC">“Teaching machines to think, <tspan fill="#E8EEFA">one model at a time.</tspan>”</text>
+  <text x="70" y="236" class="t q q1" font-size="24" font-style="italic" fill="#8FA6CC">“Data in. <tspan fill="#E8EEFA">Intelligence out.</tspan>”</text>
+  <text x="70" y="236" class="t q q2" font-size="24" font-style="italic" fill="#8FA6CC">“Code that learns. <tspan fill="#E8EEFA">Systems that last.</tspan>”</text>
   <rect x="70" y="262" width="64" height="4" rx="2" fill="#E5383B"/>
 
   <!-- shooter nozzle + strand -->
