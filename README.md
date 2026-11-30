@@ -15,7 +15,7 @@
 I'm an **AI engineer** who builds things that stay up. As a solo developer I design, ship and run **RAG-based chatbots that real users rely on**, from document ingestion and retrieval to the web app users talk to.
 
 - 🔭 **Now:** RAG chatbots with LangChain
-- 🧠 **Learning:** supervised ML, classification and regression
+- 🧠 **Learning:** deep learning and generative AI
 - 🎓 **Studying:** B.Sc. CSIT, Vedas College
 - ⚡ **Before AI:** full-stack MERN apps and competitive programming
 
@@ -36,7 +36,7 @@ I'm an **AI engineer** who builds things that stay up. As a solo developer I des
 ### 🧠 What I'm building
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&width=640&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Classification+%C2%B7+Regression+%C2%B7+RAG" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=E5383B&center=true&vCenter=true&width=640&lines=Training+models+on+real+data;Building+AI+with+LangChain;Turning+data+into+decisions;Deep+learning+%C2%B7+GenAI+%C2%B7+LLMs" alt="Typing: Training models on real data, Building AI with LangChain, Turning data into decisions" />
 </p>
 
 <p align="center">
