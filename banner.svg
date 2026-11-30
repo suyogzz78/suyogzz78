@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Suyog Gautam — AI Engineer">
+  <style>
+    .t{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    .web path{fill:none;stroke:#E8EEFA;stroke-width:1;opacity:.18}
+    .strand{fill:none;stroke:#E8EEFA;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:700;stroke-dashoffset:700;animation:shoot 4s ease-out infinite}
+    .hit{fill:#E5383B;opacity:0;animation:hit 4s ease-out infinite}
+    .dot{animation:blink 1.6s ease-in-out infinite}
+    @keyframes shoot{0%{stroke-dashoffset:700}12%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+    @keyframes hit{0%,11%{opacity:0}13%,80%{opacity:1}100%{opacity:0}}
+    @keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+  </style>
+  <defs>
+    <radialGradient id="glow" cx=".82" cy=".6" r=".5"><stop offset="0" stop-color="#1D4396" stop-opacity=".6"/><stop offset="1" stop-color="#040A1C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="red" cx=".9" cy=".9" r=".3"><stop offset="0" stop-color="#E5383B" stop-opacity=".25"/><stop offset="1" stop-color="#E5383B" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8FA6CC" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="#040A1C"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#red)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#dots)"/>
+
+  <!-- corner orb web -->
+  <g class="web">
+    <path d="M0 0L300 0M0 0L290 78M0 0L260 150M0 0L212 212M0 0L150 260M0 0L78 290M0 0L0 300"/>
+    <path d="M50 0Q44 6 48 13Q40 18 43 25Q34 30 35 35Q27 39 25 43Q18 44 13 48Q6 47 0 50"/>
+    <path d="M110 0Q97 12 106 28Q90 40 95 55Q78 66 78 78Q63 85 55 95Q40 97 28 106Q14 104 0 110"/>
+    <path d="M170 0Q150 19 164 44Q139 62 147 85Q121 101 120 120Q98 131 85 147Q62 150 44 164Q21 160 0 170"/>
+    <path d="M230 0Q203 26 222 60Q188 84 199 115Q164 137 163 163Q133 177 115 199Q84 203 60 222Q29 217 0 230"/>
+    <path d="M290 0Q256 33 280 75Q237 106 251 145Q207 173 205 205Q168 223 145 251Q106 256 75 280Q37 273 0 290"/>
+  </g>
+
+  <text x="70" y="110" class="m" font-size="15" letter-spacing="4" fill="#8FA6CC"><tspan fill="#E5383B" class="dot">●</tspan>  AI ENGINEER · NEPAL</text>
+  <text x="68" y="190" class="t" font-size="76" font-weight="800" fill="#E8EEFA" letter-spacing="-2">Suyog Gautam</text>
+  <text x="70" y="236" class="t" font-size="24" fill="#8FA6CC">RAG chatbots in production · supervised ML · full stack</text>
+  <rect x="70" y="262" width="64" height="4" rx="2" fill="#E5383B"/>
+
+  <!-- shooter nozzle + strand -->
+  <g transform="translate(1040 250)">
+    <rect x="-90" y="-26" width="120" height="52" rx="16" fill="#13306B" stroke="#8FA6CC" stroke-opacity=".5"/>
+    <rect x="-90" y="6" width="120" height="8" fill="#E5383B"/>
+    <path d="M30 -16 L58 -8 V8 L30 16 Z" fill="#13306B" stroke="#8FA6CC" stroke-opacity=".5"/>
+    <circle cx="62" cy="0" r="6" fill="#040A1C" stroke="#E5383B" stroke-width="2"/>
+  </g>
+  <path class="strand" d="M1102 250 Q1000 120 860 70"/>
+  <g class="hit" transform="translate(860 70)">
+    <circle r="3.5"/>
+    <path d="M0 0L-16 -6M0 0L-12 12M0 0L4 -17M0 0L15 -9M0 0L13 12M0 0L-2 16" stroke="#E8EEFA" stroke-width="1"/>
+  </g>
+</svg>

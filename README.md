@@ -1,55 +1,53 @@
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=suyogzz78&theme=aura&no-frame=false&no-bg=false&margin-w=4)
----
-[![](https://visitcount.itsvg.in/api?id=suyogzz78&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="./banner.svg" alt="Suyog Gautam — AI Engineer" width="100%" />
+</p>
 
-# 💫 About Me:
-<br>💻 A <strong>tech-savvy</strong> mind 🧠 thriving in the world of <strong>IT</strong> 🌐<br>
-<br>🌱 I’m currently learning LLMS
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/suyog.gautam.594717) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/suyoggautam_) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suyog-gautam-273b40315/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sutman219@gmail.com) 
-
-# 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge\&logo=csharp\&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge\&logo=powershell\&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge\&logo=redux\&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge\&logo=express\&logoColor=%2361DAFB)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=JSON%20web%20tokens)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge\&logo=vite\&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=react-router\&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge\&logo=jquery\&logoColor=white)
-![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge\&logo=appwrite\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify\&logoColor=%2300C7B7)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge\&logo=canva\&logoColor=white)
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=suyogzz78&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=suyogzz78&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=suyogzz78&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=suyogzz78)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://portfoliosuyog.vercel.app"><img src="https://img.shields.io/badge/Portfolio-040A1C?style=for-the-badge&logo=vercel&logoColor=E8EEFA" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/suyog-gautam-273b40315/"><img src="https://img.shields.io/badge/LinkedIn-13306B?style=for-the-badge&logo=linkedin&logoColor=E8EEFA" alt="LinkedIn" /></a>
+  <a href="mailto:sutman219@gmail.com"><img src="https://img.shields.io/badge/Email-E5383B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=suyogzz78&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🕸️ About
+
+I'm an **AI engineer** who builds things that stay up. As a solo developer I design, ship and run **RAG-based chatbots that are live in production**, from document ingestion and retrieval to the web app users talk to.
+
+- 🔭 **Now:** production RAG chatbots with LangChain
+- 🧠 **Learning:** supervised ML, classification and regression
+- 🎓 **Studying:** B.Sc. CSIT, Vedas College
+- ⚡ **Before AI:** full-stack MERN apps and competitive programming
+
+### 🧰 Stack
+
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=py,tensorflow,sklearn&theme=dark" alt="Python, TensorFlow, scikit-learn" />
+<img src="https://img.shields.io/badge/LangChain-0B1D47?style=for-the-badge&logo=langchain&logoColor=E8EEFA" alt="LangChain" height="40" />
+<img src="https://img.shields.io/badge/NumPy-0B1D47?style=for-the-badge&logo=numpy&logoColor=E8EEFA" alt="NumPy" height="40" />
+<img src="https://img.shields.io/badge/Pandas-0B1D47?style=for-the-badge&logo=pandas&logoColor=E8EEFA" alt="Pandas" height="40" />
+
+**Web**<br/>
+<img src="https://skillicons.dev/icons?i=react,js,tailwind,redux,nodejs,express,mongodb,postgres&theme=dark" alt="React, JavaScript, Tailwind, Redux, Node.js, Express, MongoDB, PostgreSQL" />
+
+**Languages & tools**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,cs,git,github,postman,vscode,vercel&theme=dark" alt="C, C++, Java, C#, Git, GitHub, Postman, VS Code, Vercel" />
+
+### 📌 Selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🤖 **Production RAG chatbots** | Retrieval-augmented assistants live in production, built and run solo | Python · LangChain · React |
+| 🎥 [**Examora**](https://github.com/suyogzz78/Examora-final) | Proctored exam platform with KNN face verification, gaze and head-pose tracking | MERN · Computer vision |
+| 🛒 [**MERN Store**](https://github.com/suyogzz78/EcommercesiteusingMERN) | E-commerce with JWT auth, cart and orders | React · Node · MongoDB |
+| 📌 [**Pinterest Clone**](https://github.com/suyogzz78/pinterest_clone) | Masonry image browsing, [live demo](https://pinterest-clone-iota-seven.vercel.app) | React |
+
+### 📊 Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=suyogzz78&show_icons=true&hide_border=true&bg_color=040A1C&title_color=E5383B&text_color=E8EEFA&icon_color=E5383B&ring_color=E5383B" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyogzz78&layout=compact&hide_border=true&bg_color=040A1C&title_color=E5383B&text_color=E8EEFA" alt="Top languages" height="165" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=suyogzz78&hide_border=true&background=040A1C&ring=E5383B&fire=E5383B&currStreakLabel=E5383B&sideLabels=E8EEFA&currStreakNum=E8EEFA&sideNums=E8EEFA&dates=8FA6CC&stroke=13306B" alt="GitHub streak" />
+</p>
